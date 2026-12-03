@@ -1,9 +1,9 @@
 ## FALTA POR HACER:
 <br>
 
-1. Commits requeridos (5/10).
+1. Commits requeridos (7/10).
 2. Sobrecarga de métodos (mínimo 1).
-3. DAO: interfaces, implementación del CRUD y consultas SQL parametrizadas. 
+3. DAO Listo falta probar con la conexion a la vista
 4. Repository: gestionar artículos y proveedores, manejo de listas, validaciones y comunicación entre el controlador y el DAO.
 5. View: vista principal y formulario de registro y edición (FXML), crear main-view.fxml y form-view.fxml, personalizar con CSS.
 6. Controller: creación de 2 controladores, funcionamiento de botones, validación de formularios, mensajes de error y apertura y cierre de ventanas.
