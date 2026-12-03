@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.image.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
 
-<BorderPane prefHeight="650.0" prefWidth="1000.0" stylesheets="@main-view.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.trancesick.trancesick.controller.MainController">
+<BorderPane prefHeight="650.0" prefWidth="1000.0" stylesheets="@main-view.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
     <top>
         <HBox alignment="CENTER_LEFT" prefHeight="120.0" spacing="15.0">
             <children>
@@ -16,7 +23,7 @@
                 </ImageView>
                 <Label styleClass="titulo-principal" text="TranceSick" />
                 <Region HBox.hgrow="ALWAYS" />
-                <TextField fx:id="txtBuscar" maxWidth="350.0" prefWidth="350.0" promptText="Buscar por código o proveedor" />
+                <TextField maxWidth="350.0" prefWidth="350.0" promptText="Buscar por código o proveedor" />
             </children>
             <padding>
                 <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
@@ -24,15 +31,15 @@
         </HBox>
     </top>
     <center>
-        <TableView fx:id="tblArticulos" BorderPane.alignment="CENTER">
+        <TableView BorderPane.alignment="CENTER">
             <columns>
-                <TableColumn fx:id="colCodigo" prefWidth="100.0" text="Código" />
-                <TableColumn fx:id="colTitulo" prefWidth="200.0" text="Título" />
-                <TableColumn fx:id="colArtista" prefWidth="180.0" text="Artista" />
-                <TableColumn fx:id="colTipo" prefWidth="100.0" text="Tipo" />
-                <TableColumn fx:id="colProveedor" prefWidth="180.0" text="Proveedor" />
-                <TableColumn fx:id="colEstado" prefWidth="110.0" text="Estado" />
-                <TableColumn fx:id="colValor" prefWidth="100.0" text="Valor" />
+                <TableColumn prefWidth="100.0" text="Código" />
+                <TableColumn prefWidth="200.0" text="Título" />
+                <TableColumn prefWidth="180.0" text="Artista" />
+                <TableColumn prefWidth="100.0" text="Tipo" />
+                <TableColumn prefWidth="180.0" text="Proveedor" />
+                <TableColumn prefWidth="110.0" text="Estado" />
+                <TableColumn prefWidth="100.0" text="Valor" />
             </columns>
             <BorderPane.margin>
                 <Insets bottom="10.0" left="15.0" right="15.0" top="10.0" />
@@ -42,9 +49,9 @@
     <bottom>
         <HBox alignment="CENTER" prefHeight="100.0" spacing="15.0">
             <children>
-                <Button fx:id="btnRegistrar" mnemonicParsing="false" onAction="#onRegistrar" prefWidth="120.0" text="Registrar" />
-                <Button fx:id="btnEditar" mnemonicParsing="false" prefWidth="120.0" text="Editar" />
-                <Button fx:id="btnEliminar" mnemonicParsing="false" prefWidth="120.0" text="Eliminar" />
+                <Button mnemonicParsing="false" prefWidth="120.0" text="Registrar" />
+                <Button mnemonicParsing="false" prefWidth="120.0" text="Editar" />
+                <Button mnemonicParsing="false" prefWidth="120.0" text="Eliminar" />
             </children>
             <padding>
                 <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
