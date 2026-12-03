@@ -1,7 +1,7 @@
 ## FALTA POR HACER:
 <br>
 
-1. Commits requeridos (3/10).
+1. Commits requeridos (5/10).
 2. Sobrecarga de métodos (mínimo 1).
 3. DAO: interfaces, implementación del CRUD y consultas SQL parametrizadas. 
 4. Repository: gestionar artículos y proveedores, manejo de listas, validaciones y comunicación entre el controlador y el DAO.
