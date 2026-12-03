@@ -6,7 +6,7 @@
 
 <AnchorPane prefHeight="600.0" prefWidth="650.0" stylesheets="@form-view.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.trancesick.trancesick.controller.FormController">
     <children>
-        <Label layoutX="25.0" layoutY="20.0" styleClass="titulo-formulario" text="Registro de artículo musical" />
+        <Label fx:id="lblTitulo" layoutX="25.0" layoutY="20.0" styleClass="titulo-formulario" text="Registro de artículo musical" />
         <GridPane hgap="15.0" layoutX="25.0" layoutY="65.0" vgap="15.0">
             <children>
                 <Label styleClass="subtitulo" text="Código:" />
@@ -115,9 +115,10 @@
             </rowConstraints>
         </GridPane>
         <CheckBox fx:id="chkNuevoProveedor" layoutX="165.0" layoutY="380.0" mnemonicParsing="false" text="Nuevo proveedor" />
+        <Label fx:id="lblMensaje" layoutX="394.0" layoutY="474.0" prefHeight="55.0" prefWidth="243.0" wrapText="true" />
         <HBox alignment="CENTER" layoutX="365.0" layoutY="550.0" spacing="15.0">
             <children>
-                <Button mnemonicParsing="false" prefWidth="120.0" text="Guardar" />
+                <Button fx:id="btnGuardar" mnemonicParsing="false" onAction="#onGuardar" prefWidth="120.0" text="Guardar" />
                 <Button fx:id="btnCancelar" mnemonicParsing="false" onAction="#onCancelar" prefWidth="120.0" text="Cancelar" />
             </children>
             <padding>

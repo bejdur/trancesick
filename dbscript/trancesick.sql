@@ -1,5 +1,5 @@
 CREATE DATABASE IF NOT EXISTS trancesick;
-USE trancesick_db;
+USE trancesick;
 
 CREATE TABLE proveedor (
 rut VARCHAR(12) PRIMARY KEY,

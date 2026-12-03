@@ -32,7 +32,6 @@
 .check-box .box {-fx-background-color: #FFFEF8;
     -fx-border-color: #D3CEBA;
     -fx-border-radius: 3px;}
-
 .check-box:selected .mark {-fx-background-color: #687451;}
 .button {
     -fx-background-color: #687451;
@@ -42,7 +41,8 @@
     -fx-padding: 10px 20px;
     -fx-cursor: hand;
 }
-
 .button:hover {-fx-background-color: #556042;}
-
 .button:pressed {-fx-background-color: #343C2C;}
+.mensaje-error {-fx-text-fill: #B53939;}
+.mensaje-exito {-fx-text-fill: #687451;}
+.mensaje-info {-fx-text-fill: #343C2C;}

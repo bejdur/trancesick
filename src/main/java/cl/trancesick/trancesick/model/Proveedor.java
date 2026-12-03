@@ -44,4 +44,9 @@ public class Proveedor {
         }
         this.telefono = telefono;
     }
+
+    @Override
+    public String toString() {
+        return razonSocial;
+    }
 }

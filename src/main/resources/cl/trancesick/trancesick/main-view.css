@@ -52,3 +52,11 @@
     -fx-text-fill: #343C2C;
     -fx-alignment: CENTER;
 }
+.table-row-cell.estado-catalogo {-fx-background-color: #E4EBD8;}
+.table-row-cell.estado-reservado {-fx-background-color: #F4E9C8;}
+.table-row-cell.estado-pagado {-fx-background-color: #DCE8EF;}
+.table-row-cell.estado-entregado {-fx-background-color: #E5E2DC;}
+.table-row-cell:selected {-fx-background-color: #D3CEBA;}
+.mensaje-error {-fx-text-fill: #B53939;}
+.mensaje-exito {-fx-text-fill: #687451;}
+.mensaje-info {-fx-text-fill: #343C2C;}
