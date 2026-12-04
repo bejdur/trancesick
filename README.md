@@ -37,4 +37,4 @@ de información mediante una base de datos.
 
 ## Modelo Entidad-Relación (MER)
 
-![MER](dbscript/MER.png)
+![MER](dbscript/MER.PNG)
